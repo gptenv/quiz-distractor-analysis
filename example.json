@@ -1,0 +1,42 @@
+{
+  "request": {
+    "responses": 20,
+    "correct": "b",
+    "distractor_min_percent": 10,
+    "choices": [
+      {
+        "option": "a",
+        "selections": 1
+      },
+      {
+        "option": "b",
+        "selections": 14
+      },
+      {
+        "option": "c",
+        "selections": 3
+      }
+    ]
+  },
+  "result": {
+    "omitted": 2,
+    "correct_percent": 70,
+    "choices": [
+      {
+        "option": "a",
+        "percent": 5,
+        "underselected": true
+      },
+      {
+        "option": "b",
+        "percent": 70,
+        "underselected": false
+      },
+      {
+        "option": "c",
+        "percent": 15,
+        "underselected": false
+      }
+    ]
+  }
+}
